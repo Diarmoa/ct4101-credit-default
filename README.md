@@ -20,7 +20,7 @@ Save it as data/UCI_Credit_Card.csv.
 
 - data/ : the dataset
 - notebooks/01_data_audit_and_baseline.ipynb : the full project, Milestones 2 to 4 (audit, cleaning, split, preprocessing, model comparison, tuning, final test result, error analysis, feature importance, fairness check)
-- reports/23465914_report.pdf : final report
+- 23465914_report.pdf : final report
 - requirements.txt : packages and versions
 - ASSISTANCE.md : assistance declaration
 
