@@ -19,7 +19,8 @@ Save it as data/UCI_Credit_Card.csv.
 ## Folders
 
 - data/ : the dataset
-- notebooks/01_data_audit_and_baseline.ipynb : Milestone 2 and 3 work (audit, cleaning, split, preprocessing, baselines, model comparison)
+- notebooks/01_data_audit_and_baseline.ipynb : the full project, Milestones 2 to 4 (audit, cleaning, split, preprocessing, model comparison, tuning, final test result, error analysis, feature importance, fairness check)
+- reports/23465914_report.pdf : final report
 - requirements.txt : packages and versions
 - ASSISTANCE.md : assistance declaration
 
@@ -34,3 +35,9 @@ pip install -r requirements.txt
 jupyter lab
 
 Open notebooks/01_data_audit_and_baseline.ipynb and use Run > Restart Kernel and Run All Cells.
+
+The full notebook takes around 6.5 minutes to run.
+
+## Results
+
+Final model: random forest with class weights. On the test set: F1 0.531, recall 0.558, precision 0.507, ROC AUC 0.773. It caught 740 of the 1,326 defaulters.
